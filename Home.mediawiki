@@ -1,0 +1,5 @@
+Welcome to the frankie-steen wiki!
+
+The Frankie-Steen is a Raspberry Pi based 16 mm film scanner. The goal of the frankie-steen project is to create a low cost reliable film scanner that is simple to construct and easy to modify.
+
+There are two main parts of frankie-steen. The [[interface]] and [[pyhsical_control]].
