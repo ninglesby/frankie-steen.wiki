@@ -48,4 +48,4 @@ Set the mode by setting the variable to the appropriate number.
 ## Variable: LightThread.color (list)
 Sets the color of the light. It is expecting a list with three values for red, green and blue. The values should be expressed as a percent of output from 0-100
 
-
+`lightthread.color = [75, 75, 0] # yellow`
